@@ -6,9 +6,9 @@ Es una aplicación web en **Laravel 12** y **MySQL/MariaDB** (XAMPP). Permite re
 
 ## Entregables
 
-- 📄 **Informe técnico:** [`INFORME DEL PROYECTO.pdf`](./INFORME%20DEL%20PROYECTO.pdf)
-- 🗄️ **Script de la base de datos:** [`database/sql/facturacion_laravel.sql`](./database/sql/facturacion_laravel.sql) (estructura y datos de prueba, importable en phpMyAdmin)
-- 👥 **Integrantes:** [`integrantes.txt`](./integrantes.txt)
+- **Informe técnico:** [`INFORME DEL PROYECTO.pdf`](./INFORME%20DEL%20PROYECTO.pdf)
+- **Script de la base de datos:** [`database/sql/facturacion_laravel.sql`](./database/sql/facturacion_laravel.sql) (estructura y datos de prueba, importable en phpMyAdmin)
+- **Integrantes:** [`integrantes.txt`](./integrantes.txt)
 
 ## Equipo
 
